@@ -647,7 +647,7 @@ section:nth-child(odd) {
     width: 40px;
     height: 40px;
     background: var(--color-bg-alt);
-    border: 1px solid var(--color-border);
+    border: 2px solid var(--color-border);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -659,6 +659,11 @@ section:nth-child(odd) {
     background: var(--color-primary);
     border-color: var(--color-primary);
     color: white;
+}
+
+.social {
+    width: 40px;
+    height: 40px;
 }
 
 /* ============================================
