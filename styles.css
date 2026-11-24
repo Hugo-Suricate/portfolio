@@ -82,13 +82,13 @@ img {
 }
 
 a {
-    color: var(--color-primary);
+    color: var(--color-primary-dark);
     text-decoration: none;
     transition: color var(--transition-fast);
 }
 
 a:hover {
-    color: var(--color-primary-dark);
+    color: var(--color-primary);
 }
 
 ul {
@@ -467,8 +467,8 @@ section:nth-child(odd) {
 }
 
 .tech-badge {
-    background: var(--color-bg-alt);
-    color: var(--color-text-light);
+    background: var(--color-primary);
+    color: var(--color-text);
     padding: var(--spacing-xs) var(--spacing-sm);
     border-radius: var(--radius-sm);
     font-size: var(--font-size-sm);
@@ -477,7 +477,7 @@ section:nth-child(odd) {
 
 .project-links {
     display: flex;
-    gap: var(--spacing-sm);
+    gap: var(--spacing-md);
 }
 
 .project-links a {

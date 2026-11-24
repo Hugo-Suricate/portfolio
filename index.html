@@ -122,6 +122,26 @@
                     <!-- Project Card 1 -->
                     <article class="project-card">
                         <div class="project-image">
+                            <img src="pictures/feistel.png" alt="Permutation on a deck of cards" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3 data-i18n="proj1_title">Constant-time format-preserving encryption</h3>
+                            <p data-i18n="proj1_desc">
+                                A pseudo-random permutation (PRP, also known as a format-preserving encryption) algorithm for any finite set in constant time. The state of the art (Feistel networks), which is limited to domains of size 2^n, is extended to domains of arbitrary size while maintaining parallelizable computation and constant time.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge" data-i18n="proj1_tech1">Format-preserving encryption</span>
+                                <span class="tech-badge" data-i18n="proj1_tech2">Feistel networks</span>
+                                <span class="tech-badge" data-i18n="proj1_tech3">Pseudorandom permutations</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ecommerce-demo.johndoe.dev" target="_blank" rel="noopener noreferrer" data-i18n="proj_more">See more</a>
+                                <a href="https://ecommerce-demo.johndoe.dev" target="_blank" rel="noopener noreferrer" data-i18n="proj_github">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- <article class="project-card">
+                        <div class="project-image">
                             <img src="project1.jpg" alt="Autonomous car photo" loading="lazy">
                         </div>
                         <div class="project-content">
@@ -139,25 +159,25 @@
                                 <a href="https://ecommerce-demo.johndoe.dev" target="_blank" rel="noopener noreferrer" data-i18n="proj_pub">Publications</a>
                             </div>
                         </div>
-                    </article>
+                    </article> -->
 
                     <!-- Project Card 2 -->
                     <article class="project-card">
                         <div class="project-image">
-                            <img src="project2.jpg" alt="Creative coding preview" loading="lazy">
+                            <img src="pictures/creative_coding.gif" alt="Creative coding preview" loading="lazy">
                         </div>
                         <div class="project-content">
                             <h3 data-i18n="proj2_title">Creative coding</h3>
                             <p data-i18n="proj2_desc">
-                                Generating cool visuals through code and procedural generation. I started using Processing and now migrated to Rust to generate svg files directly.
+                                Generating cool visuals through code and procedural generation. Exploration of color palette generation, floodfill algorithms, and the geometry of Penrose tilings. The early projects use Processing/Python, while the more recent ones generate SVG files using Rust code.
                             </p>
                             <div class="project-tech">
                                 <span class="tech-badge">Processing</span>
                                 <span class="tech-badge">Rust</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/johndoe/task-manager" target="_blank" rel="noopener noreferrer" data-i18n="proj_github">GitHub</a>
-                                <a href="https://taskapp.johndoe.dev" target="_blank" rel="noopener noreferrer" data-i18n="proj_demo">Live Demo</a>
+                                <a href="https://github.com/Hugo-Suricate/creative-coding" target="_blank" rel="noopener noreferrer" data-i18n="proj_github">GitHub</a>
+                                <!-- <a href="https://taskapp.johndoe.dev" target="_blank" rel="noopener noreferrer" data-i18n="proj_demo">Live Demo</a> -->
                             </div>
                         </div>
                     </article>
@@ -317,10 +337,15 @@
                 about_topic8: "Creative coding",
 
                 projects_title: "Featured Projects",
-                proj1_title: "Optimal eco-driving of autonomous car",
-                proj1_desc: "PhD thesis on the study of the optimal control problem for eco-driving autonomous cars in dynamic environments. Novel real-time optimization methods based on the identification of optimal driving modes.",
+                // proj1_title: "Optimal eco-driving of autonomous car",
+                // proj1_desc: "PhD thesis on the study of the optimal control problem for eco-driving autonomous cars in dynamic environments. Novel real-time optimization methods based on the identification of optimal driving modes.",
+                proj1_title: "Constant-time format-preserving encryption",
+                proj1_desc: "A pseudo-random permutation (PRP, also known as a format-preserving encryption) algorithm for any finite set in constant time. The state of the art (Feistel networks), which is limited to domains of size 2^n, is extended to domains of arbitrary size while maintaining parallelizable computation and constant time.",
+                proj1_tech1: "Format-preserving encryption",
+                proj1_tech2: "Feistel networks",
+                proj1_tech3: "Pseudorandom permutations",
                 proj2_title: "Creative coding",
-                proj2_desc: "Generating cool visuals through code and procedural generation. I started using Processing and now migrated to Rust to generate svg files directly.",
+                proj2_desc: "Generating cool visuals through code and procedural generation. Exploration of color palette generation, floodfill algorithms, and the geometry of Penrose tilings. The early projects use Processing/Python, while the more recent ones generate SVG files using Rust code.",
                 proj3_title: "Compliant robotics",
                 proj3_desc: "I started learning and simulating soft and compliant robots to build knowledge. I look forward to do research on the subject, please contact me !",
                 proj_github: "GitHub",
@@ -364,13 +389,13 @@
                 nav_contact: "Contact",
 
                 hero_subtitle: "Docteur en Robotique",
-                hero_description: "Passionné de robotique mobile, de mathématiques, d'eco-conception, de robots sous-actionnées et de robots compliants.",
+                hero_description: "Passionné de robotique mobile, de mathématiques, d'éco-conception, de robots sous-actionnées et de robots compliants.",
                 hero_btn_work: "Voir mes travaux",
                 hero_btn_contact: "Me contacter",
 
-                about_heading: "Je crée des expériences numériques",
-                about_p1: "Avec plus de 5 ans d'expérience en développement web, je suis spécialisé dans la création d'applications robustes et évolutives. Je crois en l'écriture d'un code propre et maintenable, tout en restant à jour avec les dernières technologies.",
-                about_p2: "Quand je ne code pas, vous me trouverez en train de contribuer à des projets open-source, d'écrire des articles techniques ou d'explorer de nouvelles piles technologiques. J'aime encadrer les développeurs juniors et partager mes connaissances avec la communauté.",
+                about_heading: "Passionné de robotique, de mathématiques et d'algorithmique",
+                about_p1: "Mes recherches et mon parcours professionnel s'articulent autour de la robotique mobile, la création et le développement d'algorithmes de navigation et de planification. J'ai travaillé avec des AGV dans de nombreux contextes, notamment des manipulateurs mobiles expérimentaux en laboratoire, des voitures électriques autonomes et des chariots élévateurs automatisés.",
+                about_p2: "En dehors de mon parcours professionnel, j'ai développé un intérêt particulier pour les manipulateurs sous-actionnés, la conception de robots parallèles et compliants offrant de bonnes performances à un coût matériel réduit. En dehors de la robotique, je code de petites applications, fais du codage procédural et créatif et toutes sortes de choses liées aux jeux.",                
                 about_topics: "Sujets préférés",
                 about_languages: "Langages utilisés",
                 about_topic1: "Navigation",
@@ -383,15 +408,20 @@
                 about_topic8: "Creative coding",
 
                 projects_title: "Projets phares",
-                proj1_title: "Éco-conduite optimale de véhicules autonomes",
-                proj1_desc: "Doctorat sur l'étude du problème de commande optimale pour l'éco-conduite de véhicules autonomes en environnements dynamiques. Méthode d'optimisation en temps réel basées sur l'identification des modes de conduite optimaux.",
+                // proj1_title: "Éco-conduite optimale de véhicules autonomes",
+                // proj1_desc: "Doctorat sur l'étude du problème de commande optimale pour l'éco-conduite de véhicules autonomes en environnements dynamiques. Méthode d'optimisation en temps réel basées sur l'identification des modes de conduite optimaux.",
+                proj1_title: "Chiffrement d'un ensemble quelconque en temps constant",
+                proj1_desc: "Algorithme de permutation pseudo-aléatoire (PRP, aussi appelé format-preserving encryption) d'un ensemble fini quelconque en temps constant. L'état de l'art (réseaux de Feistel) limité aux domaines de taille 2^n est étendu à des domaines de taille arbirtraire en conservant un calcul parallélisable et en temps constant.",
+                proj1_tech1: "Chiffrement",
+                proj1_tech2: "Réseaux de Feistel",
+                proj1_tech3: "Permutations pseudo-aléatoires",
                 proj2_title: "Creative coding",
-                proj2_desc: "Génération de visuels par le code et la génération procédurale. J'ai commencé avec Processing et suis maintenant passé à Rust pour générer des fichiers SVG directement.",
+                proj2_desc: "Génération créative de visuels par le code et la génération procédurale. Exploration de la génération de palettes de couleurs, d'algorithmes de floodfill ou de la géométrie des pavages de Penrose. Les premiers projets sont utilisent Processing/Python et eux plus récents génèrent des fichiers SVG avec du code en Rust.",
                 proj3_title: "Robots Compliants",
                 proj3_desc: "J'ai commencé à apprendre et simuler des robots souples et compliants pour acquérir des connaissances. J'aimerais faire de la recherche sur le sujet, contactez-moi !",
                 proj_github: "GitHub",
                 proj_pub: "Publications",
-                proj_more: "Détail",
+                proj_more: "Plus d'infos",
                 proj_demo: "Démo interactive",
                 proj_docs: "Documentation",
 
